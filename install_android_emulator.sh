@@ -54,7 +54,7 @@ mkdir -p "$ANDROID_HOME"
 cd "$ANDROID_HOME"
 
 echo "[+] Downloading Android command-line tools..."
-# wget -O "$SDK_TOOLS_ZIP" "https://dl.google.com/android/repository/${SDK_TOOLS_ZIP}"
+wget -O "$SDK_TOOLS_ZIP" "https://dl.google.com/android/repository/${SDK_TOOLS_ZIP}"
 
 echo "[+] Extracting command-line tools..."
 # Remove any existing installation to avoid conflicts
